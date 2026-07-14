@@ -1,0 +1,43 @@
+Introduction à l'Intelligence Artificielle et au Machine Learning
+
+L'intelligence artificielle (IA) est un domaine de l'informatique qui vise à créer des systèmes capables d'effectuer des tâches qui nécessitent normalement l'intelligence humaine. Ces tâches comprennent la reconnaissance vocale, la prise de décision, la traduction entre langues, et la perception visuelle.
+
+Le Machine Learning (apprentissage automatique) est une sous-discipline de l'IA qui donne aux ordinateurs la capacité d'apprendre à partir de données sans être explicitement programmés. Plutôt que de suivre des règles strictement définies, les algorithmes de Machine Learning construisent un modèle basé sur des données d'entraînement.
+
+Types d'apprentissage automatique
+
+L'apprentissage supervisé utilise des données étiquetées pour entraîner un modèle. Par exemple, pour un classificateur d'emails spam, le modèle apprend à partir d'exemples d'emails étiquetés comme spam ou non-spam. Les algorithmes courants incluent la régression logistique, les arbres de décision, les forêts aléatoires et les réseaux de neurones.
+
+L'apprentissage non supervisé traite des données sans étiquettes prédéfinies. L'objectif est de découvrir des structures cachées dans les données. Le clustering (comme K-Means) et la réduction de dimensionnalité (comme PCA) sont des exemples typiques d'apprentissage non supervisé.
+
+L'apprentissage par renforcement concerne des agents qui apprennent en interagissant avec un environnement. L'agent reçoit des récompenses ou des pénalités en fonction de ses actions et apprend à maximiser la récompense cumulative au fil du temps.
+
+Le Deep Learning et les Réseaux de Neurones
+
+Le Deep Learning est une technique de Machine Learning basée sur des réseaux de neurones artificiels avec de nombreuses couches. Ces réseaux sont inspirés du cerveau humain et sont particulièrement efficaces pour traiter des données non structurées comme les images, le texte et l'audio.
+
+Les réseaux de neurones convolutifs (CNN) sont spécialisés dans le traitement d'images. Ils utilisent des couches de convolution pour détecter des caractéristiques locales comme les bords, les textures et les formes.
+
+Les réseaux de neurones récurrents (RNN) et leurs variantes comme LSTM sont conçus pour traiter des séquences de données, comme le texte ou les séries temporelles. Ils maintiennent un état interne qui capture l'information des entrées précédentes.
+
+Les Transformers et le NLP
+
+Les architectures Transformer ont révolutionné le traitement du langage naturel (NLP). Introduits dans le papier "Attention is All You Need" en 2017, les Transformers utilisent un mécanisme d'attention pour traiter toutes les parties d'une séquence simultanément, contrairement aux RNN qui les traitent séquentiellement.
+
+Des modèles comme BERT, GPT et leurs variantes (DistilBERT, RoBERTa, etc.) sont pré-entraînés sur de grandes quantités de texte et peuvent être fine-tunés pour des tâches spécifiques comme la classification de texte, la réponse aux questions ou la génération de texte.
+
+Les Grands Modèles de Langage (LLM) comme GPT-4 et Mistral sont capables de générer du texte cohérent, de répondre à des questions complexes et d'effectuer un raisonnement de haut niveau. Ils sont entraînés sur des milliards de paramètres et nécessitent une puissance de calcul considérable.
+
+Applications pratiques
+
+Les applications de l'IA et du ML sont nombreuses et variées. Dans la santé, les algorithmes de ML aident à diagnostiquer des maladies à partir d'images médicales. Dans la finance, ils détectent des fraudes et prévoient des tendances du marché. Dans le domaine du transport, ils alimentent les véhicules autonomes.
+
+Le RAG (Retrieval Augmented Generation) est une technique qui améliore les LLM en leur permettant d'accéder à des informations externes lors de la génération de réponses. Plutôt que de se fier uniquement à leurs connaissances internes, les modèles RAG récupèrent des documents pertinents et les utilisent comme contexte pour générer des réponses plus précises et à jour.
+
+Enjeux et Défis
+
+Malgré les avancées remarquables, l'IA fait face à plusieurs défis importants. Les biais algorithmiques peuvent perpétuer ou amplifier des discriminations existantes dans les données d'entraînement. La transparence et l'explicabilité des modèles de Deep Learning restent un défi majeur.
+
+La consommation énergétique des grands modèles est également préoccupante. L'entraînement de modèles comme GPT-4 nécessite une quantité massive d'électricité, soulevant des questions environnementales.
+
+La protection de la vie privée est un autre enjeu crucial, notamment lorsque les modèles sont entraînés sur des données personnelles. Les réglementations comme le RGPD en Europe imposent des contraintes importantes sur l'utilisation des données.
